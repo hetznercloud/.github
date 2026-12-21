@@ -57,6 +57,10 @@
       "matchPackageNames": ["pre-commit/mirrors-prettier"],
       "replacementName": "jooola/pre-commit-prettier",
       "replacementVersion": "3.9.6"
+    },
+    {
+      "matchDepNames": ["python"],
+      "allowedVersions": "<3.15"
     }
   ],
   "customManagers": [
